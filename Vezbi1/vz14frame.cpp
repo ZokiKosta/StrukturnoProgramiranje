@@ -6,8 +6,9 @@ Za kvadratna matrica so dimenzija nxn (n<100) procitajte ja nadvoreshnata
  Na kraj ispecati ja nizata so nadvoreshnata ramka i sumite na site sloevi od 
  nizata od nadvor kon vnatre.
 */
+
 #include <iostream>
-#include <algorithm>
+// #include <algorithm>
 
 using namespace std;
 

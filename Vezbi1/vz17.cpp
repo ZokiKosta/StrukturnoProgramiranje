@@ -1,4 +1,5 @@
 /*
+ZigZag matrica so broevi do n matricata e k*k>n, ako broevite se pogolemi od n stanuvaat 0
 
 22
 

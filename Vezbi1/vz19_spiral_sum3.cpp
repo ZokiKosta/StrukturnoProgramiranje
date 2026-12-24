@@ -105,7 +105,6 @@ int main(){
                     mat[i][left] = k;
             }
         }
-        
 
         top++;
         left++;
